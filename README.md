@@ -38,11 +38,6 @@
       <th> Link </th>
     </tr>
     <tr>
-      <td align="center"> <b>Serial Production</b> (2026.11 - <img src="https://github.com/user-attachments/assets/e4c13cdd-3625-4f95-bd36-929b172b014a" width="15">) </td>
-      <td align="center"> DRI </td>
-      <td align="center"><a href="https://seriesoftrials.com/"> Homepage </a> <br/> <a href="https://www.instagram.com/seriesoftrials/"> Instagram </a></td>
-    </tr>
-    <tr>
       <td align="center"> <b>🥉 C.O.R.E. 학술제</b> (2026.09.) </td>
       <td align="center"> Leader </td>
       <td align="center"><a href="https://www.figma.com/deck/QJkds6jhcgVyWifk0Opmi0"> 도로 안전 보완을 위한<br/>WiFi CSI 기반 주차장 사각지대<br/>보행자 감지 인프라 제안 </a></td>
@@ -53,14 +48,9 @@
       <td align="center"><a href="https://github.com/Joojungbaengi"> 경기술도가</td>
     </tr>
     <tr>
-      <td align="center"> <b>IPS Lab Hompage</b> (2026.07.) </td>
-      <td align="center"> FE </td>
-      <td align="center"><a href="https://ipsecurity-lab.github.io/homepage/"> IPS Lab </a></td>
-    </tr>
-    <tr>
       <td align="center"> <b>📄 REAN: Reconstruction-aware ECG Anonymization<br />Based on Privacy–Utility Orthogonality</b> (2026.07.) </td>
       <td align="center"> 1st Author </td>
-      <td align="center"><a href="https://arxiv.org/abs/2607.06037"> IEEE BIBM<br/>short paper accepted </a></td>
+      <td align="center"><a href="https://www3.cs.stonybrook.edu/~bibm2026/documents/MainConference/sec6/papers/B1058.pdf"> IEEE BIBM<br/>short paper accepted </a></td>
     </tr>
     <tr>
       <td align="center"> <b>IT/Security Magazine</b> (2026.05 - <img src="https://github.com/user-attachments/assets/e4c13cdd-3625-4f95-bd36-929b172b014a" width="15">) </td>
